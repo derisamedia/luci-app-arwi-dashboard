@@ -19,7 +19,7 @@ if (!window.arwiDashboardState) {
         ramText: '-',
         tempVal: 0,
         tempText: '-',
-        netStatus: 'WAIT',
+        netStatus: _('WAIT'),
         netClass: 'status-text',
         netStroke: 'net-stroke-off',
         trafficText: '-'
@@ -296,14 +296,14 @@ return L.view.extend({
             return card;
         }
 
-        var cpuCard = (showCpu === '1') ? createGaugeCard('cpu', 'CPU Load', 'cpu-stroke') : null;
-        var ramCard = (showRam === '1') ? createGaugeCard('ram', 'RAM Usage', 'ram-stroke') : null;
-        var tempCard = (showTemp === '1') ? createGaugeCard('temp', 'CPU Temp', 'temp-stroke') : null;
-        var trafficCard = (showTraffic === '1') ? createGaugeCard('traffic', 'LAN Traffic', 'traffic-stroke') : null;
+        var cpuCard = (showCpu === '1') ? createGaugeCard('cpu', _('CPU Load'), 'cpu-stroke') : null;
+        var ramCard = (showRam === '1') ? createGaugeCard('ram', _('RAM Usage'), 'ram-stroke') : null;
+        var tempCard = (showTemp === '1') ? createGaugeCard('temp', _('CPU Temp'), 'temp-stroke') : null;
+        var trafficCard = (showTraffic === '1') ? createGaugeCard('traffic', _('LAN Traffic'), 'traffic-stroke') : null;
 
         var netCard = null;
         if (showNet === '1') {
-            netCard = createGaugeCard('net', 'Internet', 'net-stroke-on');
+            netCard = createGaugeCard('net', _('Internet'), 'net-stroke-on');
         }
 
         // Gauge Order
@@ -323,9 +323,9 @@ return L.view.extend({
 
         function formatSpeed(bytes, seconds) {
             if (!bytes || bytes < 0) bytes = 0;
-            if (bytes === 0) return '0 B/s';
+            if (bytes === 0) return _('0 B/s');
             var speed = bytes / seconds;
-            var units = ['B/s', 'KB/s', 'MB/s', 'GB/s'];
+            var units = [_('B/s'), _('KB/s'), _('MB/s'), _('GB/s')];
             var i = 0;
             while (speed > 1024 && i < units.length - 1) {
                 speed /= 1024;
@@ -444,7 +444,7 @@ return L.view.extend({
                         var elNetText = document.getElementById('net-text');
                         if (elNetWrapper && elNetText) {
                             var isOnline = (ping && ping.code === 0);
-                            var statusStr = isOnline ? 'ON' : 'OFF';
+                            var statusStr = isOnline ? _('ON') : _('OFF');
                             var classStr = isOnline ? 'status-text status-on' : 'status-text status-off';
                             var strokeClass = isOnline ? 'icon-wrapper net-stroke-on' : 'icon-wrapper net-stroke-off';
 
