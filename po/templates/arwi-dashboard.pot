@@ -1,0 +1,153 @@
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: applications/luci-app-arwi-dashboard/root/usr/share/luci/menu.d/luci-app-arwi-dashboard.json:3
+msgid "Arwi Dashboard"
+msgstr ""
+
+#: applications/luci-app-arwi-dashboard/root/usr/share/rpcd/acl.d/luci-app-arwi-dashboard.json:3
+msgid "Grant access to system info and file reading for dashboard gauges"
+msgstr ""
+
+#: applications/luci-app-arwi-dashboard/htdocs/luci-static/resources/view/arwi_dashboard/config.js:10
+msgid "Arwi Dashboard Settings"
+msgstr ""
+
+#: applications/luci-app-arwi-dashboard/htdocs/luci-static/resources/view/arwi_dashboard/config.js:10
+msgid "Configure the appearance and behavior of the Arwi Dashboard widgets."
+msgstr ""
+
+#: applications/luci-app-arwi-dashboard/htdocs/luci-static/resources/view/arwi_dashboard/config.js:12
+msgid "General Settings"
+msgstr ""
+
+#: applications/luci-app-arwi-dashboard/htdocs/luci-static/resources/view/arwi_dashboard/config.js:14
+msgid "Enable Dashboard Widgets"
+msgstr ""
+
+#: applications/luci-app-arwi-dashboard/htdocs/luci-static/resources/view/arwi_dashboard/config.js:14
+msgid "Show the CPU, RAM, and Internet gauges on the status page."
+msgstr ""
+
+#: applications/luci-app-arwi-dashboard/htdocs/luci-static/resources/view/arwi_dashboard/config.js:18
+msgid "Show CPU Load"
+msgstr ""
+
+#: applications/luci-app-arwi-dashboard/htdocs/luci-static/resources/view/arwi_dashboard/config.js:18
+msgid "Display the CPU Load gauge."
+msgstr ""
+
+#: applications/luci-app-arwi-dashboard/htdocs/luci-static/resources/view/arwi_dashboard/config.js:21
+msgid "Show RAM Usage"
+msgstr ""
+
+#: applications/luci-app-arwi-dashboard/htdocs/luci-static/resources/view/arwi_dashboard/config.js:21
+msgid "Display the RAM Usage gauge."
+msgstr ""
+
+#: applications/luci-app-arwi-dashboard/htdocs/luci-static/resources/view/arwi_dashboard/config.js:24
+msgid "Show CPU Temp"
+msgstr ""
+
+#: applications/luci-app-arwi-dashboard/htdocs/luci-static/resources/view/arwi_dashboard/config.js:24
+msgid "Display the CPU Temperature icon."
+msgstr ""
+
+#: applications/luci-app-arwi-dashboard/htdocs/luci-static/resources/view/arwi_dashboard/config.js:27
+msgid "Show LAN Traffic"
+msgstr ""
+
+#: applications/luci-app-arwi-dashboard/htdocs/luci-static/resources/view/arwi_dashboard/config.js:27
+msgid "Display the LAN Traffic icon."
+msgstr ""
+
+#: applications/luci-app-arwi-dashboard/htdocs/luci-static/resources/view/arwi_dashboard/config.js:30
+msgid "Show Internet Status"
+msgstr ""
+
+#: applications/luci-app-arwi-dashboard/htdocs/luci-static/resources/view/arwi_dashboard/config.js:30
+msgid "Display the Internet connectivity icon."
+msgstr ""
+
+#: applications/luci-app-arwi-dashboard/htdocs/luci-static/resources/view/arwi_dashboard/config.js:33
+msgid "Ping Host"
+msgstr ""
+
+#: applications/luci-app-arwi-dashboard/htdocs/luci-static/resources/view/arwi_dashboard/config.js:33
+msgid "Host to ping for internet connectivity check. Default is 8.8.8.8 (Google DNS)."
+msgstr ""
+
+#: applications/luci-app-arwi-dashboard/htdocs/luci-static/resources/view/arwi_dashboard/config.js:38
+msgid "Refresh Rate"
+msgstr ""
+
+#: applications/luci-app-arwi-dashboard/htdocs/luci-static/resources/view/arwi_dashboard/config.js:38
+msgid "How often to update the gauges (in seconds)."
+msgstr ""
+
+#: applications/luci-app-arwi-dashboard/htdocs/luci-static/resources/view/arwi_dashboard/config.js:39
+msgid "1 Second (Fast)"
+msgstr ""
+
+#: applications/luci-app-arwi-dashboard/htdocs/luci-static/resources/view/arwi_dashboard/config.js:40
+msgid "3 Seconds (Normal)"
+msgstr ""
+
+#: applications/luci-app-arwi-dashboard/htdocs/luci-static/resources/view/arwi_dashboard/config.js:41
+msgid "5 Seconds (Slow)"
+msgstr ""
+
+#: applications/luci-app-arwi-dashboard/htdocs/luci-static/resources/view/status/include/05_arwi_gauges.js:22
+msgid "WAIT"
+msgstr ""
+
+#: applications/luci-app-arwi-dashboard/htdocs/luci-static/resources/view/status/include/05_arwi_gauges.js:299
+msgid "CPU Load"
+msgstr ""
+
+#: applications/luci-app-arwi-dashboard/htdocs/luci-static/resources/view/status/include/05_arwi_gauges.js:300
+msgid "RAM Usage"
+msgstr ""
+
+#: applications/luci-app-arwi-dashboard/htdocs/luci-static/resources/view/status/include/05_arwi_gauges.js:301
+msgid "CPU Temp"
+msgstr ""
+
+#: applications/luci-app-arwi-dashboard/htdocs/luci-static/resources/view/status/include/05_arwi_gauges.js:302
+msgid "LAN Traffic"
+msgstr ""
+
+#: applications/luci-app-arwi-dashboard/htdocs/luci-static/resources/view/status/include/05_arwi_gauges.js:306
+msgid "Internet"
+msgstr ""
+
+#: applications/luci-app-arwi-dashboard/htdocs/luci-static/resources/view/status/include/05_arwi_gauges.js:326
+#: applications/luci-app-arwi-dashboard/htdocs/luci-static/resources/view/status/include/05_arwi_gauges.js:328
+msgid "B/s"
+msgstr ""
+
+#: applications/luci-app-arwi-dashboard/htdocs/luci-static/resources/view/status/include/05_arwi_gauges.js:328
+msgid "KB/s"
+msgstr ""
+
+#: applications/luci-app-arwi-dashboard/htdocs/luci-static/resources/view/status/include/05_arwi_gauges.js:328
+msgid "MB/s"
+msgstr ""
+
+#: applications/luci-app-arwi-dashboard/htdocs/luci-static/resources/view/status/include/05_arwi_gauges.js:328
+msgid "GB/s"
+msgstr ""
+
+#: applications/luci-app-arwi-dashboard/htdocs/luci-static/resources/view/status/include/05_arwi_gauges.js:326
+msgid "0 B/s"
+msgstr ""
+
+#: applications/luci-app-arwi-dashboard/htdocs/luci-static/resources/view/status/include/05_arwi_gauges.js:447
+msgid "ON"
+msgstr ""
+
+#: applications/luci-app-arwi-dashboard/htdocs/luci-static/resources/view/status/include/05_arwi_gauges.js:447
+msgid "OFF"
+msgstr ""
